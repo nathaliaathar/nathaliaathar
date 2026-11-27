@@ -2,7 +2,7 @@
 
 **Senior Data Analyst | SQL, Python & Applied Machine Learning | SaaS & Revenue Analytics**
 
-I turn commercial and customer data into decisions about revenue, conversion, pricing, and growth. Over five years in SaaS and cybersecurity, at **Cato Networks, Similarweb, Cybersixgill, and IBM**, I have owned analytics end to end: defining the business question, preparing the data, building the model or dashboard, and explaining the result to the people who decide.
+I turn commercial and customer data into decisions about revenue, conversion, pricing, and growth. Over five years in SaaS and cybersecurity, at **Cato Networks, Similarweb, Cybersixgill**, I have owned analytics end to end: defining the business question, preparing the data, building the model or dashboard, and explaining the result to the people who decide.
 
 I'm currently studying **Data Science and Agentic AI at Bar-Ilan University**, bringing that business experience into predictive modeling and machine learning.
 
