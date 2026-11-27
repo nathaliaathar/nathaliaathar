@@ -16,6 +16,10 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
 > Ranks 100,000 subscribers by their risk of cancelling and explains why. Contacting the riskiest 20% reaches 52% of everyone who leaves.
 
 [![streamlit app](https://img.shields.io/badge/-Streamlit%20app-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)](https://customer-churn-prediction-in-saas.streamlit.app/)
+[![code](https://img.shields.io/badge/-Code%20%26%20notebooks-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-churn-prediction-in-saas#readme)
+[![article](https://img.shields.io/badge/-Read%20the%20article-6D28D9?style=for-the-badge&logo=readdotcv&logoColor=white)](https://github.com/nathaliaathar/customer-churn-prediction-in-saas/blob/main/reports/Article.md)
+
+*Short on time? The article tells the story without code. The repo has the technical work.*
 
 All my projects are listed in my [portfolio](https://github.com/nathaliaathar/portfolio-data-science).
 
