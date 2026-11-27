@@ -4,8 +4,6 @@
 
 I turn commercial and customer data into decisions about revenue, conversion, pricing, and growth. Over five years in SaaS and cybersecurity, at **Cato Networks, Similarweb, Cybersixgill**, I have owned analytics end to end: defining the business question, preparing the data, building the model or dashboard, and explaining the result to the people who decide.
 
-I'm currently studying **Data Science and Agentic AI at Bar-Ilan University**, bringing that business experience into predictive modeling and machine learning.
-
 <div style="display: inline-block">
   <a href="https://www.linkedin.com/in/nathalia-aben-athar-897baa1a9" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/nathaliaathar/portfolio-data-science" target="_blank"><img src="https://img.shields.io/badge/portfolio-6D28D9?style=for-the-badge&logoColor=white"></a>
