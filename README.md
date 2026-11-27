@@ -6,8 +6,6 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
 
 <div style="display: inline-block">
   <a href="https://www.linkedin.com/in/nathalia-aben-athar-897baa1a9" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/nathaliaathar/portfolio-data-science" target="_blank"><img src="https://img.shields.io/badge/portfolio-6D28D9?style=for-the-badge&logoColor=white"></a>
-  <a href="mailto:nathaliaathar@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </div>
 
 ## Featured project
