@@ -11,7 +11,7 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
 ## Featured project
 
 **[Customer Churn Prediction in SaaS](https://github.com/nathaliaathar/customer-churn-prediction-in-saas)**
-> Ranks 100,000 subscribers by their risk of cancelling and explains why. Contacting the riskiest 20% reaches 52% of everyone who leaves.
+> Ranks 100,000 subscribers by their risk of cancelling and explains why. Contacting the riskiest 20% reaches half of the customers who leave, against 20% at random.
 
 [![streamlit app](https://img.shields.io/badge/-Streamlit%20app-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)](https://customer-churn-prediction-in-saas.streamlit.app/)
 [![code](https://img.shields.io/badge/-Code%20%26%20notebooks-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-churn-prediction-in-saas#readme)
