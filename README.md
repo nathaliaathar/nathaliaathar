@@ -19,7 +19,6 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
 
 *Short on time? The article tells the story without code. The repo has the technical work.*
 
-All my projects are listed in my [portfolio](https://github.com/nathaliaathar/portfolio-data-science).
 
 ## What I work with
 
