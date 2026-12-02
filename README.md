@@ -8,7 +8,7 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
   <a href="https://www.linkedin.com/in/nathalia-aben-athar-897baa1a9" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </div>
 
-## Featured project
+## Featured projects
 
 **[Customer Churn Prediction in SaaS](https://github.com/nathaliaathar/customer-churn-prediction-in-saas)**
 > Ranks 100,000 subscribers by their risk of cancelling and explains why. Contacting the riskiest 20% reaches half of the customers who leave, against 20% at random.
@@ -19,6 +19,10 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
 
 *Short on time? The article tells the story without code. The repo has the technical work.*
 
+**[Mall customer offers](https://github.com/nathaliaathar/customer-segmentation-supermarket)**
+> Splits 200 mall customers into five offer groups. Income and the spending score correlate at 0.01. Two groups earn about $87k and $89k, with scores of 82 and 17, so one high-income campaign would mix the customers to protect with the customers to test.
+
+[![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-segmentation-supermarket#readme)
 
 ## What I work with
 
