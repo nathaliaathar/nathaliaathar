@@ -24,6 +24,11 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
 
 [![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-segmentation-supermarket#readme)
 
+**[Conversion diagnosis](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis)**
+> Conversion fell 3.7 points, and the drop sits in Outbound, not in the mix of deals. The diagnosis is right in 299 of 300 hidden scenarios, against 169 for a quarter-over-quarter read. The opportunities file was created with ChatGPT.
+
+[![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis#readme)
+
 ## What I work with
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=plastic&logo=python&logoColor=ffdd54)
