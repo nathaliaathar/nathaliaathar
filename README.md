@@ -10,6 +10,11 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
 
 ## Featured projects
 
+**[Conversion diagnosis](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis)**
+> Conversion fell 3.7 points, and the drop sits in Outbound, not in the mix of deals. The diagnosis is right in 299 of 300 hidden scenarios, against 169 for a quarter-over-quarter read. The opportunities file was created with ChatGPT.
+
+[![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis#readme)
+
 **[Customer Churn Prediction in SaaS](https://github.com/nathaliaathar/customer-churn-prediction-in-saas)**
 > Ranks 100,000 subscribers by their risk of cancelling and explains why. Contacting the riskiest 20% reaches half of the customers who leave, against 20% at random.
 
@@ -23,11 +28,6 @@ I turn commercial and customer data into decisions about revenue, conversion, pr
 > Splits 200 mall customers into five offer groups. Income and the spending score correlate at 0.01. Two groups earn about $87k and $89k, with scores of 82 and 17, so one high-income campaign would mix the customers to protect with the customers to test.
 
 [![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/customer-segmentation-supermarket#readme)
-
-**[Conversion diagnosis](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis)**
-> Conversion fell 3.7 points, and the drop sits in Outbound, not in the mix of deals. The diagnosis is right in 299 of 300 hidden scenarios, against 169 for a quarter-over-quarter read. The opportunities file was created with ChatGPT.
-
-[![readme](https://img.shields.io/badge/-Read%20the%20decision-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathaliaathar/saas-conversion-rate-diagnosis#readme)
 
 ## What I work with
 
